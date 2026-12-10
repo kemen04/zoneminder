@@ -39,6 +39,9 @@
     "js-beautify": {
       "glob": "^14.0.9",
       "minimatch": "^11.0.12"
+    },
+    "jsdom": {
+      "@asamuzakjp/css-color": "^7.2.0"
     }
   }
 }
