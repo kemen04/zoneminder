@@ -40,6 +40,9 @@
       "glob": "^15.0.14",
       "minimatch": "^11.0.26"
     },
+    "editorconfig": {
+      "minimatch": "^11.0.26"
+    },
     "jsdom": {
       "@asamuzakjp/css-color": "^7.2.0"
     }
